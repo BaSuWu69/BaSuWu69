@@ -1,4 +1,8 @@
-## Hi there 👋
+<h1 align="center">Hey, I'm Shreyas Vyas 👋</h1>
+
+<p align="center">
+  🎓 CS Student • 🌱 Learning by building • 📍 Nalanda, India
+</p>
 
 <!--
 **BaSuWu69/BaSuWu69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
