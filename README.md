@@ -22,13 +22,16 @@
 
 ```python
 class Shreyas:
-    def __init__(self):
-        self.role      = "Computer Science Engineering student"
-        self.location  = "Nalanda, India 📍"
-        self.focus     = ["Data Structures & Algorithms", "Systems", "Web Development"]
-        self.building  = "Developer tools and visualizers, written from scratch"
-        self.also      = "Creative design and content work for YouTube creators"
-        self.goal      = "Internships and placements 🚀"
+    name      = "Shreyas Vyas"
+    role      = "Computer Science Engineering student"
+    location  = "Nalanda, India"
+    focus     = ["DSA", "Systems", "Web Development"]
+    building  = "Developer tools and visualizers, from scratch"
+    also_do   = "Creative design for YouTube creators"
+    goal      = "Internships and placements"
+
+    def say_hi(self):
+        print("Thanks for dropping by!")
 ```
 
 - 🔭 I like understanding things by **rebuilding them**: Git, consistent hashing, B+ trees, CPU schedulers
